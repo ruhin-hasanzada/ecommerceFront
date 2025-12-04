@@ -1,0 +1,22 @@
+{
+  "products": [
+  {
+    "productName": "Nike Air Max 90",
+    "productPrice": 129.99,
+    "productImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8uEOS8uYlatW8JM75ZjtdK1GfArI3ZtEAgQ&s",
+    "productDesc": "High-quality sneakers with premium comfort."
+  },
+  {
+    "productName": "Adidas Ultraboost",
+    "productPrice": 149.50,
+    "productImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfKxlo6xl5HtBiIaYwwL4v9a1gOTBRUsqzAA&s",
+    "productDesc": "Maximum cushioning and lightweight feel."
+  },
+  {
+    "productName": "Puma RS-X",
+    "productPrice": 115.00,
+    "productImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBSOZpqmtN5TbnAiNot69idzXPQ_AGcFWgBg&s",
+    "productDesc": "Modern chunky design with stylish color mix."
+  }
+]
+}

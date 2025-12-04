@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Product - ShopHub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">ShopHub</div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="shop.html" class="nav-link">Shop</a></li>
+                <li><a href="wishlist.html" class="nav-link">Wishlist</a></li>
+                <li><a href="basket.html" class="nav-link">Basket</a></li>
+                <li><a href="add.html" class="nav-link active">Add</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+    <main class="main-content">
+        <section class="add-section">
+            <div class="add-container">
+                <h1>Add New Product</h1>
+              
+                <form class="add-form">
+                    <div class="form-group">
+                        <label for="productName">Product Name</label>
+                        <input type="text" id="productName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="productPrice">Price</label>
+                        <input type="number" id="productPrice" step="0.01" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="productImage">Image URL</label>
+                        <input type="url" id="productImage" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="productDesc">Description</label>
+                        <textarea id="productDesc" rows="3"></textarea>
+                    </div>
+                    <button type="submit" id="addBtn" class="btn btn-primary btn-full">Add Product</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script src="./scripts/add.js"></script>
+</body>
+</html>

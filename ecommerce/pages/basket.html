@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basket - ShopHub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+ 
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">ShopHub</div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="shop.html" class="nav-link">Shop</a></li>
+                <li><a href="wishlist.html" class="nav-link">Wishlist</a></li>
+                <li><a href="basket.html" class="nav-link active">Basket</a></li>
+                <li><a href="add.html" class="nav-link">Add</a></li>
+            </ul>
+        </div>
+    </nav>
+
+ 
+    <main class="main-content">
+        <section class="basket-section">
+            <div class="basket-container">
+                <h1>Shopping Basket</h1>
+               
+                <div class="basket-items">
+                    <p class="empty-message">Your basket is empty</p>
+                </div>
+                <div class="basket-summary">
+                    <div class="summary-row">
+                        <span>Total Items:</span>
+                        <span>0</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Total Price:</span>
+                        <span>$0.00</span>
+                    </div>
+                    <button class="btn btn-primary btn-full">Checkout</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="./scripts/basket.js"></script>
+</body>
+</html>
